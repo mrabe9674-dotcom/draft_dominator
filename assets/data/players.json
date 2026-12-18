@@ -4,7 +4,7 @@
     "position": "QB",
     "nflTeam": "KC",
     "age": 31,
-    "injuryRisk": 0.25,
+    "injuryRisk": 0.0,
     "crimeRisk": 0.0,
     "teamTalentScore": 1.0,
     "projPassYds": 4450.0,
